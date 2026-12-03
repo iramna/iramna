@@ -1,12 +1,7 @@
-- 👋 Hi, I’m Iram Naseer
-- 👀 I’m interested in machine learning models
-- 🌱 I’m currently learning model development
-- 💞️ I’m looking to collaborate on any exciting project
-- 📫 How to reach me https://www.linkedin.com/in/iramnaseer
-- 😄 Pronouns: she/her
-- ⚡ Fun fact: I am a ghost 
+# Hi, I’m Iram :)
 
-<!---
-iramna/iramna is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I’m an M.Tech graduate in Computer Science from the National Institute of Technology Srinagar.
+
+I’m interested in the theory and applications of deep learning, especially in computer vision, multimodal learning, and generative AI.
+
+You can reach me at <iram_2025mcsecs007@nitsri.ac.in>.
