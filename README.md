@@ -1,4 +1,4 @@
-Iram Naseer ._.
+
 
 M.Tech in Computer Science, [National Institute of Technology Srinagar](https://nitsri.ac.in/).
 
