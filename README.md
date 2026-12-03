@@ -1,7 +1,9 @@
-# Hi, I’m Iram :)
+# Iram Naseer :)
 
-I’m an M.Tech graduate in Computer Science from the National Institute of Technology Srinagar.
+M.Tech in Computer Science, [National Institute of Technology Srinagar](https://nitsri.ac.in/).
 
-I’m interested in the theory and applications of deep learning, especially in computer vision, multimodal learning, and generative AI.
+**Research interests**  
+Deep learning theory and its applications in computer vision, multimodal learning, and generative AI.
 
-You can reach me at <iram_2025mcsecs007@nitsri.ac.in>.
+**Contact**  
+[iram_2025mcsecs007@nitsri.ac.in](mailto:iram_2025mcsecs007@nitsri.ac.in)
